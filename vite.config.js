@@ -45,12 +45,13 @@ export default defineConfig(({ _command, mode }) => {
 
       if (fs.existsSync(keyPath) && fs.existsSync(crtPath)) {
         serverConfig = {
+          port: 5174,
           https: {
             key: fs.readFileSync(keyPath),
             cert: fs.readFileSync(crtPath)
           },
           hmr: { host },
-          host
+          host: '0.0.0.0'
         }
       } else {
         console.error('[vite] SSL is enabled but one or both certificate files were not found.')

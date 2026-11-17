@@ -3,3 +3,4 @@
 /node_modules
 /resources/dist/hot
 editor.config.js
+.env

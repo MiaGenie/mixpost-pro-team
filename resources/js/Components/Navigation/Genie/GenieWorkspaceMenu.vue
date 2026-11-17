@@ -4,14 +4,10 @@ import MenuItem from '@/Components/Sidebar/MenuItem.vue'
 import MenuDelimiter from '@/Components/Sidebar/MenuDelimiter.vue'
 import MenuGroupHeader from '@/Components/Sidebar/MenuGroupHeader.vue'
 import MenuGroupBody from '@/Components/Sidebar/MenuGroupBody.vue'
-import CogIcon from '@/Icons/Cog.vue'
 import LampIcon from '@/Icons/Genie/Lamp.vue'
-import DraftIcon from '@/Icons/Genie/Draft.vue'
 import StrategyIcon from '@/Icons/Genie/Strategies.vue'
-import useAuth from '@/Composables/useAuth'
 
 const workspaceCtx = inject('workspaceCtx')
-const { user } = useAuth()
 </script>
 <template>
   <MenuDelimiter />
@@ -27,6 +23,15 @@ const { user } = useAuth()
         <StrategyIcon />
       </template>
       {{ $t('genie.strategy') }}
+    </MenuItem>
+    <MenuItem
+      :url="route('genie.ideas.index', { workspace: workspaceCtx.id })"
+      :active="$page.component === 'Genie/Workspace/Ideas/Index'"
+    >
+      <template #icon>
+        <LampIcon />
+      </template>
+      {{ $t('genie.ideas') }}
     </MenuItem>
     <!--        <MenuItem :url="route('genie.strategies.index', {workspace: workspaceCtx.id})"
                       :active="$page.component === 'Genie/Workspace/Strategies/Index'">
@@ -44,13 +49,6 @@ const { user } = useAuth()
                     <StrategyIcon/>
                 </template>
                 {{ $t('genie.strategies') }}
-            </MenuItem>
-            <MenuItem :url="route('genie.ideas.index', {workspace: workspaceCtx.id})"
-                      :active="$page.component === 'Genie/Workspace/Ideas/Index'">
-                <template #icon>
-                    <LampIcon/>
-                </template>
-                {{ $t('genie.ideas') }}
             </MenuItem>
             <MenuItem :url="route('genie.drafts.index', {workspace: workspaceCtx.id})"
                       :active="$page.component === 'Genie/Workspace/Drafts/Index'">
