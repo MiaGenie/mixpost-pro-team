@@ -886,7 +886,11 @@
         "delete_strategy_confirm": "Tem a certeza que deseja eliminar esta estratégia?",
         "approve_strategy": "Aprovar Estratégia",
         "strategy_approved": "Estratégia Aprovada",
-        "strategy_approved_msg": "Agora está pronto para começar a gerar ideias. \n Clique no botão abaixo para navegar até a página de ideias."
+        "strategy_approved_msg": "Agora está pronto para começar a gerar ideias. \n Clique no botão abaixo para navegar até a página de ideias.",
+        "faqs": "FAQs",
+        "home": {
+            "metrics": "Métricas"
+        }
     },
     "hashtag": {
         "hashtag_name": "Nome do grupo de hashtags",
@@ -903,7 +907,7 @@
         "select_timezone": "Por favor, selecione o seu fuso horário."
     },
     "media": {
-        "media_library": "Biblioteca de multimédia",
+        "media_library": "Multimédia",
         "uploads": "Carregar",
         "stock": "Fotos de arquivo",
         "gifs": "GIFs",

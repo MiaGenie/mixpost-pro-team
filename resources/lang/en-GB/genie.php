@@ -508,4 +508,10 @@ return [
     'approve_strategy' => 'Approve Strategy',
     'strategy_approved' => 'Strategy Approved',
     'strategy_approved_msg' => "You are now ready to start generating ideas. \n Click the button bellow to navigate to the ideas page.",
+
+    'faqs' => 'FAQs',
+
+    'home' => [
+        'metrics' => 'Metrics',
+    ],
 ];

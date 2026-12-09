@@ -459,4 +459,10 @@ return [
     'approve_strategy' => 'Aprovar Estratégia',
     'strategy_approved' => 'Estratégia Aprovada',
     'strategy_approved_msg' => "Agora está pronto para começar a gerar ideias. \n Clique no botão abaixo para navegar até a página de ideias.",
+
+    'faqs' => 'FAQs',
+
+    'home' => [
+        'metrics' => 'Métricas',
+    ],
 ];
