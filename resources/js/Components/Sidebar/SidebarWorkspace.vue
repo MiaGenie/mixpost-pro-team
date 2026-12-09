@@ -12,8 +12,10 @@ import GridIcon from '@/Icons/Grid.vue'
 import CalendarIcon from '@/Icons/Calendar.vue'
 import PhotoIcon from '@/Icons/Photo.vue'
 import ShareIcon from '@/Icons/Share.vue'
+import ChartBarIcon from '@/Icons/ChartBar.vue'
 import UserMenu from '@/Components/Navigation/UserMenu.vue'
 import DashboardIcon from '@/Icons/Dashboard.vue'
+import QuestionMarkCircleIcon from '@/Icons/Genie/QuestionMarkCircle.vue'
 import WebhooksIcon from '@/Icons/Webhooks.vue'
 import RectangleGroup from '../../Icons/RectangleGroup.vue'
 import Forward from '../../Icons/Forward.vue'
@@ -48,12 +50,21 @@ const { isWorkspaceAdminRole, isWorkspaceEditorRole } = useWorkspace()
       <MenuGroupBody>
         <MenuItem
           :url="route('mixpost.dashboard', { workspace: workspaceCtx.id })"
-          :active="$page.component === 'Workspace/Dashboard'"
+          :active="$page.component === 'Genie/Workspace/Dashboard'"
         >
           <template #icon>
             <DashboardIcon />
           </template>
           {{ $t('dashboard.dashboard') }}
+        </MenuItem>
+        <MenuItem
+          :url="route('genie.faqs.index', { workspace: workspaceCtx.id })"
+          :active="$page.component === 'Genie/Workspace/Faqs/Index'"
+        >
+          <template #icon>
+            <QuestionMarkCircleIcon />
+          </template>
+          {{ $t('genie.faqs') }}
         </MenuItem>
       </MenuGroupBody>
       <MenuDelimiter />
@@ -108,13 +119,21 @@ const { isWorkspaceAdminRole, isWorkspaceEditorRole } = useWorkspace()
             {{ $t('template.templates') }}
           </MenuItem>
         </template>
+        <MenuItem
+          :url="route('genie.dashboard.metrics', { workspace: workspaceCtx.id })"
+          :active="$page.component === 'Genie/Workspace/Metrics'"
+        >
+          <template #icon>
+            <ChartBarIcon />
+          </template>
+          {{ $t('genie.home.metrics') }}
+        </MenuItem>
       </MenuGroupBody>
 
       <template v-if="isWorkspaceAdminRole">
+        <GenieWorkspaceMenu />
 
-          <GenieWorkspaceMenu />
-
-          <MenuDelimiter />
+        <MenuDelimiter />
         <MenuGroupHeader
           :create-url="route('mixpost.posts.create', { workspace: workspaceCtx.id })"
         >

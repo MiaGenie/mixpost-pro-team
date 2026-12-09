@@ -805,7 +805,11 @@
         "delete_strategy_confirm": "Are you sure you want to delete this strategy?",
         "approve_strategy": "Approve Strategy",
         "strategy_approved": "Strategy Approved",
-        "strategy_approved_msg": "You are now ready to start generating ideas. \n Click the button bellow to navigate to the ideas page."
+        "strategy_approved_msg": "You are now ready to start generating ideas. \n Click the button bellow to navigate to the ideas page.",
+        "faqs": "FAQs",
+        "home": {
+            "metrics": "Metrics"
+        }
     },
     "hashtag": {
         "hashtag_name": "Hashtag Group Name",
